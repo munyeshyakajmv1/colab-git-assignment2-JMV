@@ -1,0 +1,63 @@
+Image Classification Using Random Forest and SVM
+Project Overview
+This project implements image classification using two machine learning algorithms:
+
+Random Forest Classifier
+Support Vector Machine (SVM)
+The objective is to classify images into predefined categories after applying image preprocessing techniques such as resizing and normalization.
+
+Dataset
+The dataset consists of labeled images organized into class folders. Images were resized to a uniform size and normalized before training.
+
+Methodology
+Image Preprocessing
+Load images from dataset folders
+Resize images to 64×64 pixels
+Normalize pixel values
+Flatten images into feature vectors
+Split dataset into training and testing sets
+Random Forest
+Hyperparameter tuning using GridSearchCV
+Training using optimal parameters
+Feature importance analysis
+Support Vector Machine
+Train SVM classifier on the same dataset
+Evaluate performance using classification metrics
+Compare results with Random Forest
+Evaluation Metrics
+The following metrics were used:
+
+Accuracy
+Precision
+Recall
+F1 Score
+Confusion Matrix
+Results
+Metric	Random Forest	 SVM
+Accuracy	82.26%	     85.48%
+Precision	82.68%	     85.58%
+Recall	  82.26%	     85.48%
+F1 Score	82.10%	     85.33%
+SVM achieved the best overall performance across all evaluation metrics.
+
+Feature Importance
+Feature importance analysis was performed using the Random Forest model to identify the most influential image features.
+
+Future Improvements
+Convolutional Neural Networks (CNNs)
+Data augmentation
+Larger datasets
+Transfer learning techniques
+Technologies Used
+Python
+OpenCV
+NumPy
+Pandas
+Scikit-Learn
+Matplotlib
+Seaborn
+Running the Notebook
+Open Google Colab.
+Upload images.zip.
+Run all notebook cells sequentially.
+Review generated metrics and visualizations.
